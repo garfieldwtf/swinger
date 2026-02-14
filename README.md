@@ -2,6 +2,7 @@
 
 Swinger is a beautiful, client-side, single-file Swagger-like API explorer. Drop the HTML file in a browser to quickly test APIs, demo endpoints, or embed into static sites — no build step required.
 
+Github Pages: https://garfieldwtf.github.io/swinger/swinger.html
 ---
 
 ## Features
